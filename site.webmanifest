@@ -1,11 +1,11 @@
 {
   "name": "tappunk",
   "short_name": "tappunk",
-  "description": "tappunk website.",
+  "description": "tappunk — run local, they're watching.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0f0b06",
-  "theme_color": "#130d06",
+  "theme_color": "#0f0b06",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",
