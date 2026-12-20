@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>stack — tappunk</title>
+    <meta name="description" content="The stack tappunk runs: local inference, encrypted guests, a fail-closed edge, and Tor egress." />
+    <link rel="canonical" href="https://tappunk.com/stack/" />
+    <meta property="og:title" content="stack — tappunk" />
+    <meta
+      property="og:description"
+      content="The stack tappunk runs: local inference, encrypted guests, a fail-closed edge, and Tor egress."
+    />
+    <meta property="og:url" content="https://tappunk.com/stack/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://tappunk.com/assets/og-banner.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="stack — tappunk" />
+    <meta
+      name="twitter:description"
+      content="The stack tappunk runs: local inference, encrypted guests, a fail-closed edge, and Tor egress."
+    />
+    <meta name="twitter:image" content="https://tappunk.com/assets/og-banner.png" />
+    <meta name="theme-color" content="#faf5ec" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f0b06" media="(prefers-color-scheme: dark)" />
+    <link rel="stylesheet" href="/assets/fonts/fonts.css" />
+    <link rel="me" href="https://github.com/tappunk" />
+    <link rel="me" href="https://x.com/tappunk" />
+    <link rel="me" href="https://bsky.app/profile/tappunk.com" />
+    <link rel="me" href="https://mastodon.social/@tappunk" />
+    <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16" />
+    <link rel="icon" type="image/png" href="/favicon-48x48.png" sizes="48x48" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="stylesheet" href="/assets/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-head">
+        <a class="page-back rise" href="/">← tappunk</a>
+        <h1 class="page-title rise">stack</h1>
+        <p class="page-intro rise">
+          Everything I need runs from my laptop. The fleet
+          behind it is one terminal away and exists to serve the work.
+        </p>
+      </header>
+
+      <section class="page-list rise" aria-label="Stack ledger">
+        <article class="entry">
+          <p class="entry-head">
+            <span class="name">inference</span>
+            <span class="status">daily driver</span>
+          </p>
+          <p>
+            oMLX serves Qwen4-35B-A3B on the Mac, llama.cpp is built from source
+            because it is easier to audit, and stable-diffusion.cpp runs
+            Qwen-Image. One server at a time: on a 48 GB host memory is the
+            scarce resource. Models load on demand and nothing leaves the LAN.
+          </p>
+        </article>
+
+        <article class="entry">
+          <p class="entry-head">
+            <span class="name">host</span>
+            <span class="status">minimized</span>
+          </p>
+          <p>
+            MacBook Pro M4 Max, 48 GB of unified memory. The laptop is the
+            control surface: macOS does inference and fleet hub and nothing
+            else. The work happens inside guests.
+          </p>
+        </article>
+
+        <article class="entry">
+          <p class="entry-head">
+            <span class="name">guests</span>
+            <span class="status">always on</span>
+          </p>
+          <p>
+            Debian 13.8 + i3 in UTM type-VZ VMs on the laptop itself,
+            LUKS-encrypted. i3 over a full DE and X11 over Wayland: fewer
+            layers between the agent and the thing it operates, and the agent
+            can drive the desktop.
+          </p>
+        </article>
+
+        <article class="entry">
+          <p class="entry-head">
+            <span class="name">edge</span>
+            <span class="status">always on</span>
+          </p>
+          <p>
+            OPNsense on Proxmox is the firewall for the whole fleet. Egress
+            policy by IP range: clearnet, WireGuard zone, Tor zone, LAN-only.
+            Fail-closed: a dead tunnel kills connectivity instead of leaking.
+            Zero inbound surface, no global IPv6, DNS locked per zone.
+          </p>
+        </article>
+
+        <article class="entry">
+          <p class="entry-head">
+            <span class="name">egress</span>
+            <span class="status">always on</span>
+          </p>
+          <p>
+            A whonix-gateway VM routes other machines through Tor, on an
+            isolated internal bridge behind obfs4. The Bitcoin full node sits
+            behind it. fetch runs SearXNG + Firecrawl behind WireGuard so
+            queries never originate from the ISP IP.
+          </p>
+        </article>
+
+        <article class="entry">
+          <p class="entry-head">
+            <span class="name">daily</span>
+          </p>
+          <p>
+            neovim + LazyVim, <code>pass</code> for secrets, pi as the coding
+            agent. Terminal-only workflow from one laptop; the shell has been
+            the whole interface for decades.
+          </p>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

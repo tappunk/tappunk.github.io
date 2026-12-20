@@ -196,7 +196,7 @@ body {
   transform: translateX(3px);
 }
 
-.tools {
+.page {
   min-height: 100svh;
   max-width: 640px;
   margin: 0 auto;
@@ -206,23 +206,23 @@ body {
     radial-gradient(900px 500px at 86% -8%, rgba(255, 144, 36, 0.11), transparent 58%);
 }
 
-.tools .tools-back {
+.page .page-back {
   animation-delay: 0ms;
 }
 
-.tools .tools-title {
+.page .page-title {
   animation-delay: 60ms;
 }
 
-.tools .tools-intro {
+.page .page-intro {
   animation-delay: 120ms;
 }
 
-.tools .tools-list {
+.page .page-list {
   animation-delay: 180ms;
 }
 
-.tools-back {
+.page-back {
   display: inline-block;
   margin-bottom: 2.2rem;
   color: var(--color-text-3);
@@ -231,11 +231,11 @@ body {
   transition: color 0.2s;
 }
 
-.tools-back:hover {
+.page-back:hover {
   color: var(--color-brand);
 }
 
-.tools-title {
+.page-title {
   margin: 0;
   font-family: "Instrument Serif", "Iowan Old Style", Georgia, serif;
   font-size: clamp(2.8rem, 8vw, 3.6rem);
@@ -245,7 +245,7 @@ body {
   color: var(--color-text-1);
 }
 
-.tools-intro {
+.page-intro {
   margin: 0.8rem 0 0;
   max-width: 46ch;
   font-size: 1rem;
@@ -253,7 +253,7 @@ body {
   color: var(--color-text-2);
 }
 
-.tools-list {
+.page-list {
   margin-top: 3rem;
   display: flex;
   flex-direction: column;
@@ -352,5 +352,46 @@ body {
 }
 
 .not-found a:hover {
+  border-bottom-color: var(--color-brand);
+}
+
+/* --- work page --- */
+
+.entry-head a:only-of-type {
+  color: var(--color-text-1);
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.entry-head .name {
+  color: var(--color-text-1);
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.entry-head .status {
+  color: var(--color-text-3);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+
+.site-nav a + a {
+  margin-left: 1.4rem;
+}
+
+.work-contact {
+  margin-top: 3rem;
+  font-size: 0.95rem;
+}
+
+.work-contact a {
+  color: var(--color-text-2);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-border);
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.work-contact a:hover {
+  color: var(--color-brand);
   border-bottom-color: var(--color-brand);
 }
